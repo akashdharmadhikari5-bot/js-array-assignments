@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>To-Do List Manager</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f9;
+        padding: 30px;
+      }
+
+      .box {
+        max-width: 450px;
+        margin: auto;
+        background: #ffffff;
+        padding: 20px;
+        border-radius: 6px;
+        border: 1px solid #ddd;
+      }
+
+      input {
+        padding: 7px 10px;
+        font-size: 14px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+      }
+
+      button {
+        padding: 7px 12px;
+        font-size: 14px;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        color: #fff;
+        background-color: #0d6efd;
+      }
+
+      button:hover {
+        background-color: #0b5ed7;
+      }
+
+      .task-list {
+        margin-top: 20px;
+      }
+
+      .task-item {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 10px;
+        font-size: 15px;
+      }
+
+      .delete-btn:hover {
+        background-color: #b02a37;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box">
+      <h3>1. To-Do List Manager</h3>
+
+      <input type="text" id="taskInput" placeholder="Enter a task" />
+      <button onclick="addTask()">Add Task</button>
+      <button onclick="clearAllTasks()">Clear All</button>
+
+      <div id="taskList" class="task-list"></div>
+    </div>
+
+    <script src="Task1.js"></script>
+  </body>
+</html>

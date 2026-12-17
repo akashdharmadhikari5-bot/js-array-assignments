@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Student Marks Calculator</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f6f9;
+        padding: 30px;
+      }
+
+      .card {
+        max-width: 480px;
+        margin: auto;
+        background: #fff;
+        padding: 20px;
+        border: 1px solid #dce1e7;
+        border-radius: 6px;
+      }
+
+      input {
+        padding: 6px 10px;
+        font-size: 14px;
+        border: 1px solid #bbb;
+        border-radius: 4px;
+        width: 140px;
+      }
+
+      button {
+        padding: 6px 12px;
+        font-size: 14px;
+        background-color: #0d6efd;
+        color: #fff;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        margin-left: 4px;
+      }
+
+      button:hover {
+        background-color: #0b5ed7;
+      }
+
+      .results {
+        margin-top: 18px;
+        padding-top: 12px;
+        border-top: 1px solid #e5e7eb;
+        font-size: 14px;
+        line-height: 1.7;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h3>2. Student Marks Calculator</h3>
+
+      <input type="number" id="markInput" placeholder="Enter a mark" />
+      <button onclick="addMark()">Add Mark</button>
+      <button onclick="calculateMarks()">Calculate</button>
+      <button onclick="resetMarks()">Reset</button>
+
+      <div class="results" id="results">
+        <p>Total Marks: <span id="total">-</span></p>
+        <p>Average Marks: <span id="average">-</span></p>
+        <p>Highest Mark: <span id="highest">-</span></p>
+        <p>Lowest Mark: <span id="lowest">-</span></p>
+      </div>
+    </div>
+
+    <script src="Task2.js"></script>
+  </body>
+</html>

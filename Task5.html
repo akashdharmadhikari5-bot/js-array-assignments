@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>5. Sort Names Alphabetically</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f6f9;
+        padding: 30px;
+      }
+
+      .card {
+        max-width: 520px;
+        margin: auto;
+        background: #fff;
+        padding: 20px;
+        border: 1px solid #ddd;
+        border-radius: 6px;
+      }
+
+      input {
+        padding: 6px 10px;
+        font-size: 14px;
+        border: 1px solid #bbb;
+        border-radius: 4px;
+      }
+
+      button {
+        padding: 6px 12px;
+        font-size: 14px;
+        background-color: #0d6efd;
+        color: #fff;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        margin-left: 4px;
+      }
+
+      button:hover {
+        background-color: #0b5ed7;
+      }
+
+      .name-display {
+        margin-top: 15px;
+        padding: 12px;
+        border: 1px solid #e2e6ea;
+        border-radius: 4px;
+        min-height: 24px;
+        font-size: 14px;
+      }
+
+      .name-display span:nth-child(odd) {
+        background-color: #f8f9fa;
+        padding: 2px 4px;
+        border-radius: 3px;
+      }
+
+      .name-display span:hover {
+        background-color: #e7f1ff;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h3>5. Sort Names Alphabetically</h3>
+
+      <input type="text" id="nameInput" placeholder="Enter a name" />
+      <button onclick="addName()">Add Name</button>
+      <button onclick="sortNames()">Sort</button>
+      <button onclick="resetNames()">Reset</button>
+
+      <div id="nameList" class="name-display"></div>
+    </div>
+
+    <script src="Task5.js"></script>
+  </body>
+</html>
